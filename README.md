@@ -13,8 +13,11 @@
 **Cyber Range Internship:** LOG(N) Pacific | **Tools:** Sentinel · KQL · Defender XDR · Tenable · MITRE ATT&CK · NIST
 
 ---
+## Professional Focus
 
-I'm a Senior Endpoint Technician at Council Rock School District (8,000+ users) transitioning into threat detection and incident response. I'm interning at LOG(N) Pacific on detection engineering and vulnerability management — self-funded and self-directed. Learning by doing real investigations, writing detection and hunting queries, and documenting my methodology so my work is transparent and reproducible.
+I am a **Senior Endpoint Technician** at **Council Rock School District** (supporting an environment of **8,000+ users**) transitioning into **threat detection and incident response**. Alongside my day-to-day endpoint and incident triage work, I am completing a self-funded, self-directed internship with **LOG(N) Pacific** focused on **threat detection engineering** and **vulnerability management**.
+
+Rather than relying solely on passive study, I learn by running real investigations, authoring detection and hunting queries, and documenting my methodology step by step so my findings and workflows remain transparent, auditable, and reproducible.
 
 ---
 
