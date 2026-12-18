@@ -29,6 +29,7 @@
   <img src="https://img.shields.io/badge/Defender_XDR-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Defender XDR" />
   <img src="https://img.shields.io/badge/KQL-5C2D91?style=flat-square" alt="KQL" />
   <img src="https://img.shields.io/badge/Adlumin_SOAR%2FMDR-2B2B2B?style=flat-square" alt="Adlumin SOAR/MDR" />
+  <img src="https://img.shields.io/badge/FortiGate-EE3124?style=flat-square" alt="FortiGate" />
   <img src="https://img.shields.io/badge/Tenable_Nessus-00B5E2?style=flat-square" alt="Tenable Nessus" />
   <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B22222?style=flat-square" alt="MITRE ATT&CK" />
   <img src="https://img.shields.io/badge/NIST_800--61-333333?style=flat-square" alt="NIST 800-61" />
@@ -50,6 +51,7 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 | :--- | :--- | :--- |
 | [**Threat Hunt: QUARTZFANG (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-QUARTZFANG-2026) | Guided AI-directed espionage scenario modeled on Campaign C0062: SSRF, Redis cron backdoor, credential theft, database dumping, and HTTPS exfiltration. Used KQL across 4 hosts and 9 Sentinel tables to solve **28/28 flags**, flag 2 fabricated attacker log claims, and separate noise from real activity. | Completed |
 | [**Threat Hunt: EchoLeak (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026) | Traced an indirect Microsoft 365 Copilot prompt injection (`CVE-2025-32711`) where hidden instructions in an email attachment accessed 13 files. Practiced KQL queries across `OfficeActivity`, `CopilotAudit`, and Entra logs (**17/17 flags**). | Completed |
+| [**Help Desk Security Playbook**](https://github.com/Danielle-Respes/HelpDesk-Security-Playbook) | Sanitized triage workflows bridging IT support and SecOps: alert/phishing checks (Exchange Message Trace), Adlumin SOAR/MDR containment, proactive student device labeling in Snipe-IT, and using **FortiGate, MAC, and IP addresses** to locate **34 isolated, mislabeled desktops**. | Active |
 
 ---
 
@@ -61,11 +63,12 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 | [**Northpeak Descent (Jun 2026)**](https://github.com/Danielle-Respes/Northpeak-Descent-Cross-Platform-Intrusion-Sentinel-KQL-2026) | Cross-platform Windows & Linux hunt (19 flags across 5 sections): valid-account RDP, NetExec SMB pivot, Run-key persistence, and C2 beacons. Corrected an initial wrong assumption by checking timestamps carefully. | Sentinel · Defender XDR · KQL |
 | [**Vulnerability Management Lab**](https://github.com/Danielle-Respes/Vulnerability-Management) | Practiced a full vulnerability workflow in Azure: authenticated Tenable Nessus scans, CVSS prioritization, 4 remediation rounds, GUI-based system hardening, and a mock Change Advisory Board (CAB) presentation. | Tenable · Azure VMs · NIST |
 | [**EmberForge Source Leak (Sep 2026)**](https://github.com/Danielle-Respes/EmberForge-Source-Leak) | Active Directory attack investigation lab practicing identity telemetry review and threat hunting workflows. | Active Directory · KQL |
+
 ---
 
 ## Tools I Use & Am Learning
 
-* **Daily at Work (Endpoint & Triage):** Microsoft Defender for Endpoint / XDR · Adlumin SOAR/MDR · FortiGate (read-only/MAC & IP lookup) · Entra ID · Active Directory · MFA · Exchange Message Trace · Intune MDM · Jamf MDM · Snipe-IT · VirusTotal
+* **Daily at Work (Endpoint & Triage):** Microsoft Defender for Endpoint / XDR · Adlumin SOAR/MDR · FortiGate (read-only / MAC & IP lookup) · Entra ID · Active Directory · MFA · Exchange Message Trace · Intune MDM · Jamf MDM · Snipe-IT · VirusTotal
 * **Practicing in Labs (SecOps):** Microsoft Sentinel · KQL (Kusto Query Language) · Tenable Nessus · CVSS Scoring · Azure VMs & NSGs · GUI-Based System Hardening (SMB Signing, RDP NLA, LAN Manager)
 * **Frameworks Studied:** NIST CSF · NIST 800-53 · NIST 800-61 · MITRE ATT&CK & ATLAS
 
@@ -82,7 +85,4 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 ---
 
 <sub>*All lab write-ups and KQL queries in this portfolio use sanitized or Cyber Range telemetry—no internal school district data is ever shared.*</sub>
-
-
-
 
