@@ -50,7 +50,6 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 | :--- | :--- | :--- |
 | [**Threat Hunt: QUARTZFANG (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-QUARTZFANG-2026) | Guided AI-directed espionage scenario modeled on Campaign C0062: SSRF, Redis cron backdoor, credential theft, database dumping, and HTTPS exfiltration. Used KQL across 4 hosts and 9 Sentinel tables to solve **28/28 flags**, flag 2 fabricated attacker log claims, and separate noise from real activity. | Completed |
 | [**Threat Hunt: EchoLeak (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026) | Traced an indirect Microsoft 365 Copilot prompt injection (`CVE-2025-32711`) where hidden instructions in an email attachment accessed 13 files. Practiced KQL queries across `OfficeActivity`, `CopilotAudit`, and Entra logs (**17/17 flags**). | Completed |
-| [**Help Desk Security Playbook**](https://github.com/Danielle-Respes/HelpDesk-Security-Playbook) | Applying what I'm learning directly in my endpoint support role: alert triage, identity lockouts, phishing checks with Exchange Message Trace, Adlumin SOAR/MDR containment/recovery, and asset reconciliation. | Active |
 
 ---
 
@@ -66,7 +65,7 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 
 ## Tools I Use & Am Learning
 
-* **Daily at Work (Endpoint & Triage):** Microsoft Defender for Endpoint / XDR · Adlumin SOAR/MDR · Entra ID · Active Directory · MFA · Exchange Message Trace · Intune MDM · Jamf MDM · Snipe-IT · VirusTotal
+* **Daily at Work (Endpoint & Triage):** Microsoft Defender for Endpoint / XDR · Adlumin SOAR/MDR · FortiGate (read-only/MAC & IP lookup) · Entra ID · Active Directory · MFA · Exchange Message Trace · Intune MDM · Jamf MDM · Snipe-IT · VirusTotal
 * **Practicing in Labs (SecOps):** Microsoft Sentinel · KQL (Kusto Query Language) · Tenable Nessus · CVSS Scoring · Azure VMs & NSGs · GUI-Based System Hardening (SMB Signing, RDP NLA, LAN Manager)
 * **Frameworks Studied:** NIST CSF · NIST 800-53 · NIST 800-61 · MITRE ATT&CK & ATLAS
 
