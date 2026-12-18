@@ -1,86 +1,89 @@
 <h1 align="center">Danielle Respes</h1>
+
 <p align="center">
-<strong>Senior Endpoint Technician &nbsp;|&nbsp; Threat Hunting &nbsp;|&nbsp; Detection Engineering &nbsp;|&nbsp; Incident Response</strong>
-</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/danielle-respes-64113767/">LinkedIn</a> &nbsp;|&nbsp;
-<strong>   CompTIA Security+ (expected November 2026)</strong> &nbsp;|&nbsp;
-<strong>   U.S. Citizen · Security Clearance Eligible</strong>
+  <strong>CompTIA Security+ (SY0-701)</strong> &nbsp;|&nbsp;
+  <strong>Senior Endpoint Technician</strong> &nbsp;|&nbsp;
+  <strong>Aspiring Cybersecurity Analyst</strong>
 </p>
 
----
+<p align="center">
+  <a href="https://www.credly.com/badges/15e61fec-2049-4b03-ba7b-12ae39346384/linked_in_profile">
+    <img width="160" height="160" alt="CompTIA Security+ CE Certified Badge" src="https://github.com/user-attachments/assets/2240c1a6-6a25-4a5f-a14e-950937cd37ad" />
+  </a>
+</p>
 
-**Cyber Range Internship:** LOG(N) Pacific | **Tools:** Sentinel · KQL · Defender XDR · Tenable · MITRE ATT&CK · NIST
+<p align="center">
+  <a href="https://www.linkedin.com/in/danielle-respes-64113767/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/badge/CompTIA_Security+-C8202F?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
+  <img src="https://img.shields.io/badge/U.S._Citizen-Clearance_Eligible-1F4E79?style=for-the-badge" alt="U.S. Citizen · Security Clearance Eligible" />
+</p>
 
----
-## Professional Focus
+<p align="center">
+  <sub><strong>Cert ID:</strong> <code>COMP001022951344</code> (Earned Dec 2026 · Valid Through Dec 2029) &nbsp;·&nbsp; <strong>Internship:</strong> LOG(N) Pacific Cyber Range</sub>
+</p>
 
-I am a **Senior Endpoint Technician** at **Council Rock School District** (supporting an environment of **8,000+ users**) transitioning into **threat detection and incident response**. Alongside my day-to-day endpoint and incident triage work, I am completing a self-funded, self-directed internship with **LOG(N) Pacific** focused on **threat detection engineering** and **vulnerability management**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Sentinel" />
+  <img src="https://img.shields.io/badge/Defender_XDR-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Defender XDR" />
+  <img src="https://img.shields.io/badge/KQL-5C2D91?style=flat-square" alt="KQL" />
+  <img src="https://img.shields.io/badge/Adlumin_SOAR%2FMDR-2B2B2B?style=flat-square" alt="Adlumin SOAR/MDR" />
+  <img src="https://img.shields.io/badge/Tenable_Nessus-00B5E2?style=flat-square" alt="Tenable Nessus" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B22222?style=flat-square" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/NIST_800--61-333333?style=flat-square" alt="NIST 800-61" />
+</p>
 
-Rather than relying solely on passive study, I learn by running real investigations, authoring detection and hunting queries, and documenting my methodology step by step so my findings and workflows remain transparent, auditable, and reproducible.
+<hr />
 
----
+## About Me
 
-## Recent Threat Hunts
+I am a Senior Endpoint Technician supporting 2,120+ building users (within an 8,000+ account school district) who is actively building toward a full-time role in cybersecurity. Alongside my day-to-day help desk and endpoint work, I just earned my **CompTIA Security+ (SY0-701)** certification and am completing a hands-on Cyber Range internship with **LOG(N) Pacific** to practice threat hunting, log analysis, and vulnerability management.
 
-| Investigation | Focus | Status |
-|---|---|---|
-| [Threat Hunt: QUARTZFANG (Oct 2026)](https://github.com/Danielle-Respes/Threat-Hunt-QUARTZFANG-2026) | Investigated an AI-directed espionage intrusion modeled on Anthropic's Campaign C0062: an SSRF in a document preview API led to a Redis cron backdoor, credential theft, database dumping, encrypted HTTPS exfiltration and a sudo backdoor account. Traced it across 4 hosts and 9 Sentinel tables with KQL, caught 2 fabricated claims in the attacker's AI agent log, and ruled out 4 look-alike noise patterns. 28/28 flags solved. | Completed |
-| [Threat Hunt: EchoLeak (Oct 2026)](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026) | Investigated how hidden instructions in an email attachment hijacked Microsoft 365 Copilot (CVE-2025-32711), leading to 13 confidential files being accessed and leaked through image links. Used Sentinel and KQL across Office, Copilot and Entra logs. | Completed |
-
----
-
-
-## Professional Focus
-
-I'm an endpoint support technician transitioning into security. In my current help desk role I'm applying what I'm learning in security, including alert triage, identity response, and KQL investigation.
-
-| Investigation | Focus | Status |
-|---|---|---|
-| [Help Desk Security Playbook](https://github.com/Danielle-Respes/HelpDesk-Security-Playbook) | Applying alert triage, identity response, and KQL investigation in my current help desk role. | Active |
-
----
-
-## Completed Investigations
-
-| Project | Description | Tools |
-|---|---|---|
-| [Hidden Directive DFIR](https://github.com/Danielle-Respes/Hidden-Directive-Threat-Hunt-Investigation-Sentinel-MDE-2026) | 12-phase incident reconstruction — Greenfield Logistics intrusion. Sentinel + Defender XDR telemetry. Full incident report with evidence citations. Completed August 2026. | Sentinel · Defender XDR · KQL |
-| [Northpeak Descent](https://github.com/Danielle-Respes/Northpeak-Descent-Cross-Platform-Intrusion-Sentinel-KQL-2026) | Cross-platform intrusion hunt across Windows and Linux (June 2026). Solved all 19 flags across 5 sections: valid-account RDP, Linux recon, NetExec SMB pivot, Run-key persistence, encoded beacons to look-alike C2 domains, and customer data exfiltration. Initial "Linux first" theory was wrong; disproved it with timestamps and worked it from the evidence. | Sentinel · Defender XDR · KQL |
-| [Vulnerability Management Program](https://github.com/Danielle-Respes/Vulnerability-Management) | Full program lifecycle: policy drafting, authenticated Tenable scans, CVSS prioritization, 4 remediation rounds, Change Advisory Board presentation. | Tenable · Azure VMs · NIST |
+Instead of only reading textbooks, I learn by doing—practicing KQL queries, working through guided investigation labs, and writing down what I learned (including mistakes I caught and corrected) so recruiters and hiring managers can see how I actually think through a problem.
 
 ---
 
+## Recent Labs & Threat Hunts
 
-
-## Area of Focus
-
-**Detection Engineering:** Building KQL hunting queries and Sentinel detections for MITRE ATT&CK techniques. Full cycle: research → query → test → deploy → analyst playbook. Part of LOG(N) Pacific internship.
-
-**Threat Hunting:**     Lateral movement detection (practicing about 3 hunts per month through the LOG(N) Pacific internship)
-
----
-
-## Technical Stack
-
-**SIEM / XDR:** Microsoft Sentinel · Defender for Endpoint · Defender XDR
-
-**Detection & Hunting:** KQL · Advanced Hunting · Tenable Nessus · CVSS
-
-**Identity & Access:**  Entra ID (formerly Azure AD) · MFA · Conditional Access · Microsoft 365 · Intune
-
-**Frameworks:** NIST CSF · NIST 800-53 · NIST 800-61 · MITRE ATT&CK
-
-**Scripting:** PowerShell · KQL
-
-**Security Operations:** Incident response · Log analysis · Artifact analysis 
+| Investigation | What I Practiced | Status |
+| :--- | :--- | :--- |
+| **Threat Hunt: QUARTZFANG (Oct 2026)** | Guided AI-directed espionage scenario modeled on Campaign C0062: SSRF, Redis cron backdoor, credential theft, database dumping, and HTTPS exfiltration. Used KQL across 4 hosts and 9 Sentinel tables to solve **28/28 flags**, flag 2 fabricated attacker log claims, and separate noise from real activity. | Completed |
+| **Threat Hunt: EchoLeak (Oct 2026)** | Traced an indirect Microsoft 365 Copilot prompt injection (`CVE-2025-32711`) where hidden instructions in an email attachment accessed 13 files. Practiced KQL queries across `OfficeActivity`, `CopilotAudit`, and Entra logs (**17/17 flags**). | Completed |
+| **Help Desk Security Playbook** | Applying what I'm learning directly in my endpoint support role: alert triage, identity lockouts, phishing checks with Exchange Message Trace, Adlumin SOAR/MDR containment/recovery, and asset reconciliation. | Active |
 
 ---
 
-## Education & Certifications
+## Earlier Cyber Range Projects
 
-**In Progress:**    CompTIA Security+ (expected November 2026)
+| Project | Summary | Tools Practiced |
+| :--- | :--- | :--- |
+| **Hidden Directive DFIR (Aug 2026)** | My first live, unguided-style incident reconstruction (Greenfield Logistics). Practiced tracing a 12-phase intrusion and documenting evidence citations in a full report. | Sentinel · Defender XDR · KQL |
+| **Northpeak Descent (Jun 2026)** | Cross-platform Windows & Linux hunt (19 flags across 5 sections): valid-account RDP, NetExec SMB pivot, Run-key persistence, and C2 beacons. Corrected an initial wrong assumption by checking timestamps carefully. | Sentinel · Defender XDR · KQL |
+| **Vulnerability Management Lab** | Practiced a full vulnerability workflow in Azure: authenticated Tenable Nessus scans, CVSS prioritization, 4 remediation rounds, GUI-based system hardening, and a mock Change Advisory Board (CAB) presentation. | Tenable · Azure VMs · NIST |
 
-**Coursework:** MD-102 (Endpoint Administrator) · AZ-104 (Azure Administrator)
+---
 
-**Clearance:** U.S. Citizen · Ability to Obtain Security Clearance
+## Tools I Use & Am Learning
+
+* **Daily at Work (Endpoint & Triage):** Microsoft Defender for Endpoint / XDR · Adlumin SOAR/MDR · Entra ID · Active Directory · MFA · Exchange Message Trace · Intune MDM · Jamf MDM · Snipe-IT · VirusTotal
+* **Practicing in Labs (SecOps):** Microsoft Sentinel · KQL (Kusto Query Language) · Tenable Nessus · CVSS Scoring · Azure VMs & NSGs · GUI-Based System Hardening (SMB Signing, RDP NLA, LAN Manager)
+* **Frameworks Studied:** NIST CSF · NIST 800-53 · NIST 800-61 · MITRE ATT&CK & ATLAS
+
+---
+
+## Certifications & Training
+
+* **CompTIA Security+ (SY0-701)** — Earned December 2026 | Valid Through December 2029 | Cert ID: `COMP001022951344`
+* **Earlier Certifications:** Microsoft Certified Systems Engineer (MCSE, 1999) · Cisco Certified Network Associate (CCNA, 1999) · Lean Six Sigma Green Belt
+* **Recent Coursework:** StormWind Studios (CompTIA Security+, AZ-104 Azure Administrator, MD-102 Endpoint Administrator)
+* **Next Up (Starting January 2027):** Agentic AI Trade Skool · OWASP Top 10 for Agentic AI & LLMs
+* **Clearance:** U.S. Citizen · Security Clearance Eligible
+
+---
+
+<sub>*All lab write-ups and KQL queries in this portfolio use sanitized or Cyber Range telemetry—no internal school district data is ever shared.*</sub>
+
+
+
+
