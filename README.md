@@ -39,9 +39,9 @@
 
 ## About Me
 
-I am a Senior Endpoint Technician supporting 2,120+ building users (within an 8,000+ account school district) who is actively building toward a full-time role in cybersecurity. Alongside my day-to-day help desk and endpoint work, I just earned my **CompTIA Security+ (SY0-701)** certification and am completing a hands-on Cyber Range internship with **LOG(N) Pacific** to practice threat hunting, log analysis, and vulnerability management.
+I work in high school IT support as a Senior Endpoint Technician, supporting 2,120+ building users (within an 8,000+ account school district). My work includes help desk support, endpoint reimaging, and security-related triage with Adlumin, Microsoft Defender, Azure/Entra sign-ins, impossible-travel alerts, and phishing investigations. I earned **CompTIA Security+ (SY0-701)** and am expanding my college-level studies and cyber range experience in threat hunting, vulnerability management, and agentic AI security. I'm exploring my next career step in security analysis, incident response, or digital forensics.
 
-Instead of only reading textbooks, I learn by doing—practicing KQL queries, working through guided investigation labs, and writing down what I learned (including mistakes I caught and corrected) so recruiters and hiring managers can see how I actually think through a problem.
+I learn by doing: working through cyber range investigations, practicing KQL, reviewing evidence, and documenting mistakes and corrections. **I use AI as a learning tool** to understand concepts, troubleshoot queries, and organize my notes; my lab write-ups explain when the work was AI-assisted and distinguish verified results from assumptions.
 
 ---
 
@@ -49,6 +49,7 @@ Instead of only reading textbooks, I learn by doing—practicing KQL queries, wo
 
 | Investigation | What I Practiced | Status |
 | :--- | :--- | :--- |
+| [**Broken Guardrail — AI-Assisted Threat Hunt (Dec 2026)**](https://github.com/Danielle-Respes/Hunt---Broken-Guardrail) | **Hard cyber range:** 37/37 flags, 3,200/3,200 points, 7/7 stages. Used AI for learning and KQL support while reviewing Azure, Sysmon, Windows Security, LLM/MCP, and network evidence. Traced chatbot password-reset abuse, domain access, persistence, C2 containment, and limits of exfiltration evidence. Includes a visual case story and concise report. | Completed on time |
 | [**Threat Hunt: QUARTZFANG (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-QUARTZFANG-2026) | Guided AI-directed espionage scenario modeled on Campaign C0062: SSRF, Redis cron backdoor, credential theft, database dumping, and HTTPS exfiltration. Used KQL across 4 hosts and 9 Sentinel tables to solve **28/28 flags**, flag 2 fabricated attacker log claims, and separate noise from real activity. | Completed |
 | [**Threat Hunt: EchoLeak (Oct 2026)**](https://github.com/Danielle-Respes/Threat-Hunt-EchoLeak-Copilot-Prompt-Injection-Sentinel-KQL-Oct-2026) | Traced an indirect Microsoft 365 Copilot prompt injection (`CVE-2025-32711`) where hidden instructions in an email attachment accessed 13 files. Practiced KQL queries across `OfficeActivity`, `CopilotAudit`, and Entra logs (**17/17 flags**). | Completed |
 | [**Help Desk Security Playbook**](https://github.com/Danielle-Respes/HelpDesk-Security-Playbook) | Sanitized triage workflows bridging IT support and SecOps: alert/phishing checks (Exchange Message Trace), Adlumin SOAR/MDR containment, proactive student device labeling in Snipe-IT, and using **FortiGate, MAC, and IP addresses** to locate **34 isolated, mislabeled desktops**. | Active |
