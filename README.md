@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/CompTIA_Security+-C8202F?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
-  <img src="https://img.shields.io/badge/U.S._Citizen-Clearance_Eligible-1F4E79?style=for-the-badge" alt="U.S. Citizen · Security Clearance Eligible" />
+  <img src="https://img.shields.io/badge/U.S._Citizen-Ability_to_Obtain_a_Security_Clearance-1F4E79?style=for-the-badge" alt="U.S. Citizen · Ability to Obtain a Security Clearance" />
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ At Council Rock School District, I support endpoints and users while assisting w
 * **Earlier Certifications:** Microsoft Certified Systems Engineer (MCSE, 1999) · Cisco Certified Network Associate (CCNA, 1999) · Lean Six Sigma Green Belt
 * **Recent Coursework:** StormWind Studios (CompTIA Security+, AZ-104 Azure Administrator, MD-102 Endpoint Administrator)
 * **Next Up (Starting January 2027):** Agentic AI Trade Skool · OWASP Top 10 for Agentic AI & LLMs
-* **Clearance:** U.S. Citizen · Security Clearance Eligible
+* **Clearance:** U.S. Citizen · Ability to Obtain a Security Clearance
 
 ---
 
