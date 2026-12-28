@@ -45,7 +45,7 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 ---
 
-## Current & Upcoming Projects
+## Current Project
 
 ### [Keystone Financial — AI Honeypot & STIG Capstone](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
@@ -59,6 +59,16 @@ A planned, isolated Azure lab for a fictional financial services company combini
 | Planned | 0/10 verified | 0 tests executed |
 
 [Explore the planned architecture, research question and project roadmap](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+
+---
+
+## Upcoming Projects
+
+| Investigation | What I Plan to Practice | Status |
+| :--- | :--- | :--- |
+| **Operation CLAWHAVOC — AI Agent Supply Chain** | **Cyber range · Medium · 3 Linux systems · 7 tables.** I’ll trace how a malicious OpenClaw skill reached a production server, check for credential exposure and changes in agent behavior, and investigate whether a suspicious PostgreSQL session was connected. | **Jan 9, 2027 — opens at 14:00 UTC** |
+| **Still Water — Hybrid Identity Investigation** | **Cyber range · Hard · 39 flags · 3,325 points.** I’ll compare VPN, Active Directory, Microsoft Entra ID and Microsoft Graph activity across more than a million records to test whether stolen VPN credentials explain unusual directory replication at Brookfield College. | **Jan 23, 2027 — opens at 14:00 UTC** |
+| **Coldvane** | **Cyber range · 10 flags · 925 points.** I’ll practice building a timeline from the evidence and explaining which conclusions I can support. Scenario details are pending. | **Feb 13, 2027 — scheduled to open** |
 
 ---
 
