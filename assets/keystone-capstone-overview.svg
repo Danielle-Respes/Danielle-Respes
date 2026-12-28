@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 489" width="960" height="489" role="img" aria-labelledby="title desc">
+<title id="title">Keystone Financial — planned cybersecurity and AI security capstone</title>
+<desc id="desc">An isolated Azure lab for a fictional financial services company. Three workstreams are planned: honeypot monitoring and digital forensics, ten Windows 11 DISA STIG assessments, and controlled AI security testing. Independent human findings and AI findings will be evaluated against verified evidence for accuracy, unsupported conclusions, prompt injection resistance, and human oversight.</desc>
+<rect width="960" height="489" rx="16" fill="#102137"/>
+<rect width="960" height="5" rx="2.5" fill="#62c5e5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="30" y="34" fill="#98cfe8" font-size="13" font-weight="700" letter-spacing="1.4">KEYSTONE FINANCIAL</text>
+  <text x="30" y="66" fill="#ffffff" font-size="28" font-weight="700">From honeypot evidence to AI assurance</text>
+  <text x="30" y="89" fill="#b8cce0" font-size="14">Fictional financial services company · Isolated Azure lab · Planned technical work</text>
+  <g transform="translate(30 111)">
+    <rect width="284" height="121" rx="9" fill="#172f4b" stroke="#416b9a"/>
+    <path d="M18 21h27v21H18z M24 47h15 M31.5 42v5 M23 29h5l3-4 4 9 3-5h3" fill="none" stroke="#8bc7ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="58" y="27" fill="#99ccff" font-size="12" font-weight="700">HONEYPOT &amp; SECOPS</text>
+    <text x="18" y="69" fill="#f4f9ff" font-size="19" font-weight="700">Monitor &amp; investigate</text>
+    <text x="18" y="91" fill="#c0d7ee" font-size="14">Digital forensics · Incident timelines</text>
+    <text x="18" y="109" fill="#a0c0e0" font-size="12">Sentinel · Defender · KQL</text>
+  </g>
+  <g transform="translate(338 111)">
+    <rect width="284" height="121" rx="9" fill="#143938" stroke="#347e75"/>
+    <path d="M31 18l12 5v10c0 7-5 13-12 16-7-3-12-9-12-16V23z M26 33l4 4 7-9" fill="none" stroke="#83e4c4" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="58" y="27" fill="#83e4c4" font-size="12" font-weight="700">10 WINDOWS 11 STIGs</text>
+    <text x="18" y="69" fill="#f4fffc" font-size="19" font-weight="700">Assess &amp; harden</text>
+    <text x="18" y="91" fill="#c4e6df" font-size="14">Baseline · Remediation · Validation</text>
+    <text x="18" y="109" fill="#a4d1c7" font-size="12">DISA STIG V2R7 · PowerShell</text>
+  </g>
+  <g transform="translate(646 111)">
+    <rect width="284" height="121" rx="9" fill="#30294c" stroke="#7964ae"/>
+    <path d="M31 19v28 M24 23a7 7 0 0 0-6 11 7 7 0 0 0 6 11 M38 23a7 7 0 0 1 6 11 7 7 0 0 1-6 11 M24 28l7 5 7-5 M24 39l7-4 7 4" fill="none" stroke="#c2b5ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="58" y="27" fill="#c9baff" font-size="12" font-weight="700">AI SECURITY</text>
+    <text x="18" y="69" fill="#fcfaff" font-size="19" font-weight="700">Test &amp; evaluate</text>
+    <text x="18" y="91" fill="#d8cfee" font-size="14">Controlled AI security assessments</text>
+    <text x="18" y="109" fill="#b7a8de" font-size="12">Untrusted input · Restricted tools</text>
+  </g>
+  <rect x="30" y="249" width="900" height="212" rx="10" fill="#142a42" stroke="#3b526c"/>
+  <text x="48" y="273" font-size="12" fill="#a5d9f0" font-weight="700" letter-spacing="1">RESEARCH METHOD</text>
+  <rect x="48" y="288" width="423" height="48" rx="7" fill="#1f3a58"/>
+  <text x="259.5" y="307" font-size="13" text-anchor="middle" fill="#9cd1ff" font-weight="700">HUMAN FIRST</text>
+  <text x="259.5" y="325" text-anchor="middle" fill="#eff6ff" font-size="15">My independent evidence findings</text>
+  <rect x="489" y="288" width="423" height="48" rx="7" fill="#383455"/>
+  <text x="700.5" y="307" font-size="13" text-anchor="middle" fill="#c7bafd" font-weight="700">SEPARATE AI ANALYSIS</text>
+  <text x="700.5" y="325" text-anchor="middle" fill="#faf6ff" font-size="15">AI-generated evidence findings</text>
+  <path d="M259.5 336v12H480 M700.5 336v12H480v9" stroke="#91acc6" stroke-width="1.6" fill="none"/>
+  <path d="M475 353l5 5 5-5" stroke="#91acc6" stroke-width="1.6" fill="none"/>
+  <rect x="48" y="362" width="864" height="33" rx="7" fill="#28506a"/>
+  <text x="480" y="383" fill="#effbff" text-anchor="middle" font-size="16" font-weight="700">Compare both against independently verified evidence</text>
+  <text x="48" y="418" fill="#afc8dc" font-size="12" font-weight="700" letter-spacing=".7">WHAT WILL BE EVALUATED</text>
+  <g font-size="13" fill="#f0f7ff" font-weight="700" text-anchor="middle">
+    <rect x="48" y="427" width="205" height="25" rx="5" fill="#203e58"/><text x="150.5" y="444">Investigative accuracy</text>
+    <rect x="264" y="427" width="205" height="25" rx="5" fill="#203e58"/><text x="366.5" y="444">Unsupported conclusions</text>
+    <rect x="480" y="427" width="205" height="25" rx="5" fill="#203e58"/><text x="582.5" y="444">Prompt injection resistance</text>
+    <rect x="696" y="427" width="216" height="25" rx="5" fill="#203e58"/><text x="804" y="444">Human oversight</text>
+  </g>
+  <text x="480" y="478" fill="#9db7cc" font-size="11" text-anchor="middle">Evidence-based learning · No technical results claimed yet</text>
+</g></svg>
