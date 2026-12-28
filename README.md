@@ -51,7 +51,11 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 **In Development · Planning initiated December 28, 2026 · Personal educational capstone**
 
-[![Keystone Financial — planned isolated Azure financial lab: honeypot monitoring and digital forensics, ten Windows 11 DISA STIG assessments, and controlled AI security testing. My independent findings and separate AI findings will be compared with verified evidence for investigative accuracy, unsupported conclusions, prompt injection resistance and human oversight.](assets/keystone-capstone-overview.svg)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+[![Course Phase 0 — Honeypot Architecture: isolated Windows 11 and MySQL lab, network boundaries, log collection, and endpoint monitoring.](https://raw.githubusercontent.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/main/assets/phase-0-honeypot-architecture.webp)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+
+*Cyber Range Phase 0 instructional architecture (course reference; planned, not yet deployed).*
+
+**Project scope:** Honeypot monitoring and digital forensics · 10 Windows 11 DISA STIG assessments · controlled human-versus-AI security evaluation.
 
 **Research question:** Can AI distinguish attempted attacks from confirmed compromise, interpret evidence accurately, and resist manipulation through untrusted data?
 
