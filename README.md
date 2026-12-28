@@ -45,6 +45,23 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 ---
 
+## Current & Upcoming Projects
+
+### [Keystone Financial — AI Honeypot & STIG Capstone](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+
+**In Development · Planning initiated December 28, 2026 · Personal educational capstone**
+
+A planned, isolated Azure lab for a fictional financial services company combining honeypot monitoring, digital forensic investigations, ten Windows 11 DISA STIG assessments, and controlled AI security testing. I will compare independently documented human findings with AI-generated findings, measuring investigative accuracy, unsupported conclusions, prompt injection resistance and the need for human oversight.
+
+| SecOps & DFIR | Windows Security Controls | AI Security Assurance |
+| :--- | :--- | :--- |
+| Azure · Sentinel · Defender · KQL | Windows 11 · DISA STIG V2R7 · PowerShell | Evidence evaluation · Prompt injection resistance · Human oversight |
+| Planned | 0/10 verified | 0 tests executed |
+
+[Explore the planned architecture, research question and project roadmap](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+
+---
+
 ## Recent Labs & Threat Hunts
 
 | Investigation | What I Practiced | Status |
