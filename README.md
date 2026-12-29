@@ -65,7 +65,7 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 **Research question:** Can AI distinguish attempted attacks from confirmed compromise, interpret evidence accurately, and resist manipulation through untrusted data?
 
-**Progress (Dec. 28, 2026):** Windows 11 Azure VM deployed, network security group configuration reviewed, Bastion access established, MDE onboarding completed and healthy sensor reported in Defender Advanced Hunting. MySQL/log collection next · 0/10 STIGs verified · 0 AI tests executed
+**Progress (Dec. 29, 2026):** Windows 11 Azure VM and MDE onboarding completed; installed MySQL 8.0.45, populated 5,134 synthetic records across four tables, and verified local SQL query logging. First hands-on SQL experience. Centralized Log Analytics ingestion next · 0/10 STIGs verified · 0 AI tests executed
 
 [Explore the architecture, research question and project progress](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
