@@ -51,9 +51,15 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 **In Development · Planning initiated December 28, 2026 · Personal educational capstone**
 
-[![Course Phase 0 — Honeypot Architecture: isolated Windows 11 and MySQL lab, network boundaries, log collection, and endpoint monitoring.](https://raw.githubusercontent.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/main/assets/phase-0-honeypot-architecture.webp)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+**Phase 0 — Honeypot Architecture**
 
-*Cyber Range Phase 0 instructional architecture (course reference; planned, not yet deployed).*
+<p align="center">
+  <a href="https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/assets/phase-0-honeypot-architecture.webp">
+    <img width="680" src="https://raw.githubusercontent.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/main/assets/phase-0-profile-preview.webp" alt="Cyber Range Phase 0 reference architecture: isolated Windows 11 and MySQL lab, network security boundaries, log collection and endpoint monitoring. Click to view the full diagram." />
+  </a>
+</p>
+
+*Cyber Range instructional architecture · Planned, not yet deployed · [View full-size diagram](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/assets/phase-0-honeypot-architecture.webp)*
 
 **Project scope:** Honeypot monitoring and digital forensics · 10 Windows 11 DISA STIG assessments · controlled human-versus-AI security evaluation.
 
