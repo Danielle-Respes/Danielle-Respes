@@ -49,7 +49,7 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 ### [Keystone Financial — AI Honeypot & STIG Capstone](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
-**In Development · Planning initiated December 28, 2026 · Personal educational capstone**
+**In Development · Started December 28, 2026 · Personal educational capstone**
 
 **Phase 0 — Honeypot Architecture**
 
@@ -59,15 +59,15 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
   </a>
 </p>
 
-*Cyber Range instructional architecture · Planned, not yet deployed · [View full-size diagram](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/assets/phase-0-honeypot-architecture.webp)*
+*Cyber Range instructional architecture · Reference design; implementation underway · [View full-size diagram](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/assets/phase-0-honeypot-architecture.webp)*
 
 **Project scope:** Honeypot monitoring and digital forensics · 10 Windows 11 DISA STIG assessments · controlled human-versus-AI security evaluation.
 
 **Research question:** Can AI distinguish attempted attacks from confirmed compromise, interpret evidence accurately, and resist manipulation through untrusted data?
 
-**Progress:** Lab planning · 0/10 STIGs verified · 0 AI tests executed
+**Progress (Dec. 28, 2026):** Windows 11 Azure VM deployed, network security group configuration reviewed, Bastion access established, MDE onboarding completed and healthy sensor reported in Defender Advanced Hunting. MySQL/log collection next · 0/10 STIGs verified · 0 AI tests executed
 
-[Explore the planned architecture, research question and project roadmap](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+[Explore the architecture, research question and project progress](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
 ---
 
