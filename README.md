@@ -79,7 +79,11 @@ Installed MySQL 8.0.45, imported 5,134 synthetic records across four tables and 
 
 Configured AMA and a custom-text-log DCR; verified the SQL test marker, 47 MySQL log records and 5,552 endpoint records across five Defender tables. [View the Phase 3 evidence table](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-3--wire-logging-to-log-analytics).
 
-**Next: Phase 4 — Write Detections** · STIG checks verified 0/10 · AI tests run 0.
+**Phase 4 — Write Detections** · Completed Dec 30, 2026
+
+Configured two Sentinel scheduled analytics rules with entity mapping. Validated zero matching VM logons and two expected local MySQL connections; corrected a device-name filter. [View the Phase 4 baseline evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-4--write-detections).
+
+**Next: Phase 5 — Controlled honeypot activation (safety review required)** · STIG checks verified 0/10 · AI tests run 0.
 
 [View all course phases (0–10) and project evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#honeypot-course-roadmap-phases-010)
 
