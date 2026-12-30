@@ -75,7 +75,11 @@ Deployed a Windows 11 Azure VM, reviewed network security, onboarded Microsoft D
 
 Installed MySQL 8.0.45, imported 5,134 synthetic records across four tables and verified local query logging in my first hands-on SQL lab.
 
-**Next: Phase 3 — Wire logging to Log Analytics** · STIG checks verified 0/10 · AI tests run 0.
+**Phase 3 — Wire logging to Log Analytics** · Completed Dec 30, 2026
+
+Configured AMA and a custom-text-log DCR; verified the SQL test marker, 47 MySQL log records and 5,552 endpoint records across five Defender tables. [View the Phase 3 evidence table](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-3--wire-logging-to-log-analytics).
+
+**Next: Phase 4 — Write Detections** · STIG checks verified 0/10 · AI tests run 0.
 
 [View all course phases (0–10) and project evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#honeypot-course-roadmap-phases-010)
 
