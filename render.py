@@ -80,5 +80,11 @@ for name, heading in [('upcoming','Upcoming Projects'),('projects','Recent Labs 
         rows.append(f"| {link} | {summary} | {status} |")
     start = md.index("## "+heading+"\n")
     bar = "| :--- | :--- | :--- |\n"
-    section(md[start:md.index(bar,start)]+bar,"\n---","\n".join(rows)+"\n")
+    end = md.index("\n---",start)
+    prefix = md[start:md.index(bar,start)]+bar
+    # Keep independently maintained profile entries outside this feed.
+    if name == "projects":
+        manual = [line for line in md[start:end].splitlines() if line.startswith("| [") and "/Threat-Hunt-" not in line]
+        rows.extend(manual)
+    section(prefix,"\n---","\n".join(rows)+"\n")
 file.write_text(md)
