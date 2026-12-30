@@ -67,9 +67,17 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 **Research question:** Can AI distinguish attempted attacks from confirmed compromise, interpret evidence accurately, and resist manipulation through untrusted data?
 
-**Progress (Dec. 29, 2026):** I set up a Windows 11 VM in Azure, onboarded it to Microsoft Defender for Endpoint and verified local query logging in MySQL 8.0.45. In my first SQL lab, I populated four tables with 5,134 synthetic records. Next is centralized logging in Log Analytics. STIG checks verified 0/10 · AI tests run 0.
+**Phase 1 — Build the VM Honeypot** · Completed Dec 28, 2026
 
-[Explore the architecture, research question and project progress](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+Deployed a Windows 11 Azure VM, reviewed network security, onboarded Microsoft Defender for Endpoint and verified a healthy sensor.
+
+**Phase 2 — Install & populate MySQL** · Completed Dec 29, 2026
+
+Installed MySQL 8.0.45, imported 5,134 synthetic records across four tables and verified local query logging in my first hands-on SQL lab.
+
+**Next: Phase 3 — Wire logging to Log Analytics** · STIG checks verified 0/10 · AI tests run 0.
+
+[View all course phases (0–10) and project evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#honeypot-course-roadmap-phases-010)
 
 ---
 
