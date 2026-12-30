@@ -1,0 +1,96 @@
+{
+  "certifications": [
+    "CompTIA Security+ (SY0-701)"
+  ],
+  "lab": {
+    "title": "Keystone Financial",
+    "status": "In Development",
+    "started": "December 28, 2026",
+    "date": "Dec. 29, 2026",
+    "progress": "I set up a Windows 11 VM in Azure, onboarded it to Microsoft Defender for Endpoint and verified local query logging in MySQL 8.0.45. In my first SQL lab, I populated four tables with 5,134 synthetic records. Next is centralized logging in Log Analytics. STIG checks verified 0/10 · AI tests run 0.",
+    "repo": "Keystone-Financial-AI-Security-Capstone",
+    "image": "assets/phase-0-honeypot-architecture.webp",
+    "preview": "assets/phase-0-profile-preview.webp"
+  },
+  "upcoming": [
+    {
+      "title": "Operation CLAWHAVOC — AI Agent Supply Chain",
+      "summary": "**Cyber range · Medium · 3 Linux systems · 7 tables.** I’ll trace how a malicious OpenClaw skill reached a production server, check for credential exposure and changes in agent behavior, and investigate whether a suspicious PostgreSQL session was connected.",
+      "status": "Jan 9, 2027 — opens at 14:00 UTC",
+      "featured": true
+    },
+    {
+      "title": "Still Water — VPN Credentials & AD Replication",
+      "summary": "**Cyber range · Hard · 1M+ records · 6 tables.** I’ll check whether stolen VPN credentials explain unusual Active Directory replication.",
+      "status": "Jan 23, 2027 — opens at 14:00 UTC",
+      "featured": false
+    },
+    {
+      "title": "Coldvane — Timeline Reconstruction",
+      "summary": "**Cyber range · 10 flags · 925 points.** I’ll use the evidence to reconstruct the sequence of events.",
+      "status": "Feb 13, 2027 — scheduled to open",
+      "featured": false
+    }
+  ],
+  "projects": [
+    {
+      "title": "IRONSPINE — AI Software Supply Chain",
+      "repo": "Threat-Hunt-IRONSPINE",
+      "summary": "**Cyber range · 23/23 flags · 2,250/2,250 points.** Used Microsoft Defender and KQL to trace a compromised LiteLLM update across Linux build and application servers. Linked seven outbound connections to two Python processes. PostgreSQL logged a customer export request. The evidence supported spread through deployment but left data theft unconfirmed.",
+      "status": [
+        "Nov 26, 2026 — completed on time",
+        "Dec 25, 2026 — guided second pass"
+      ],
+      "report": "IRONSPINE.pdf",
+      "image": "story.jpg",
+      "alt": "Illustrated timeline of the LiteLLM package compromise",
+      "tools": "Defender · Python · PostgreSQL",
+      "featured": true
+    },
+    {
+      "title": "PHP2Shell — WordPress & Linux",
+      "repo": "Threat-Hunt-PHP2Shell",
+      "summary": "**Cyber range · 18/18 flags · 1,750/1,750 points.** Used Microsoft Defender XDR, Sentinel and KQL to compare Apache and Linux Sysmon logs. Traced 62 shell launches on a WordPress server and uncovered 26 earlier requests. An SSH keyword match led to a local key search. The evidence did not establish lateral movement.",
+      "status": [
+        "Nov 13, 2026 — completed on time",
+        "Dec 24, 2026 — guided second pass"
+      ],
+      "report": "hunt-report.md",
+      "image": "assets/hartwell-sentinel.webp",
+      "alt": "Hartwell investigation timeline using Apache, Linux process and authentication records",
+      "tools": "Apache · Sysmon · Defender XDR",
+      "featured": true
+    },
+    {
+      "title": "Broken Guardrail — AI Chatbot Abuse",
+      "repo": "Threat-Hunt-Broken-Guardrail",
+      "summary": "**Cyber range · 37/37 flags · 3,200/3,200 points.** Used Microsoft Sentinel and KQL to trace Azure activity to a Python implant on Linux. Correlated chatbot, MCP and Windows Security logs to investigate password resets and confirm lateral movement to the Windows domain controller. Counted 29,710 allowed command-and-control flows before containment.",
+      "status": [
+        "Dec 23, 2026 — completed on time"
+      ],
+      "report": "REPORT.md",
+      "image": "assets/broken-guardrail-comic.svg",
+      "alt": "Seven illustrated steps from chatbot abuse to domain access",
+      "tools": "Sentinel · KQL · Azure",
+      "featured": true
+    },
+    {
+      "title": "QUARTZFANG — AI Agent Espionage",
+      "repo": "Threat-Hunt-QUARTZFANG",
+      "summary": "**Cyber range · 28/28 flags.** Used Microsoft Sentinel and KQL across 4 hosts and 9 tables to trace an AI agent’s attack from a document preview API flaw (SSRF) to credential theft, a PostgreSQL database dump and HTTPS exfiltration. Checked the agent’s claims against system logs and identified two fabrications.",
+      "status": [
+        "Oct 2026 — completed"
+      ],
+      "featured": false
+    },
+    {
+      "title": "EchoLeak — AI Prompt Injection in Copilot",
+      "repo": "Threat-Hunt-EchoLeak",
+      "summary": "**Cyber range · 17/17 flags.** Used Microsoft Sentinel and KQL to compare Microsoft 365 audit logs, Copilot activity and Entra ID sign-ins. Traced how hidden instructions in an email attachment led Copilot to access 13 confidential files (CVE-2025-32711). The logs couldn’t confirm whether data left the organization.",
+      "status": [
+        "Oct 2026 — completed"
+      ],
+      "featured": false
+    }
+  ]
+}
