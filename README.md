@@ -51,7 +51,18 @@ I learn by doing: working through cyber range investigations, practicing KQL, re
 
 ### [Keystone Financial — AI Honeypot & STIG Capstone](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
-**In Development · Started December 28, 2026 · Personal educational capstone**
+**In development · Started Dec 28, 2026 · Updated Dec 30, 2026**
+
+[![Keystone Financial project map — From lab to forensic investigation](https://raw.githubusercontent.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/main/assets/keystone-project-map.svg)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
+
+Instructor-guided Azure lab integrating Windows 11, MySQL, Defender XDR, Log Analytics and Sentinel. I verified 5,134 synthetic database records, six telemetry tables and two enabled detection rules, and prepared a pre-breach investigation baseline. Future work includes evidence-based threat investigation, ten Windows 11 STIGs and controlled AI security evaluation.
+
+**Progress:** Phases 0–5 documented or course checklist completed · Next: Phase 6 — Detect the Breach. Containment verification pending; no compromise established.
+
+[View project overview and technical evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone) · [Detailed tracker](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/PROJECT-TRACKER.md)
+
+<details>
+<summary><strong>Expand individual course milestones and original architecture</strong></summary>
 
 **Phase 0 — Honeypot Architecture**
 
@@ -77,19 +88,21 @@ Installed MySQL 8.0.45, imported 5,134 synthetic records across four tables and 
 
 **Phase 3 — Wire logging to Log Analytics** · Completed Dec 30, 2026
 
-Configured AMA and a custom-text-log DCR; verified the SQL test marker, 47 MySQL log records and 5,552 endpoint records across five Defender tables. [View the Phase 3 evidence table](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-3--wire-logging-to-log-analytics).
+Configured AMA and a custom-text-log DCR; verified the SQL test marker, 47 MySQL log records and 5,552 endpoint records across five Defender tables. [View the Phase 3 evidence table](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/docs/phase-1-secops.md#course-phase-3--wire-logging-to-log-analytics).
 
 **Phase 4 — Write Detections** · Completed Dec 30, 2026
 
-Configured two Sentinel scheduled analytics rules with entity mapping. Validated zero matching VM logons and two expected local MySQL connections; corrected a device-name filter. [View the Phase 4 baseline evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-4--write-detections).
+Configured two Sentinel scheduled analytics rules with entity mapping. Validated zero matching VM logons and two expected local MySQL connections; corrected a device-name filter. [View the Phase 4 baseline evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/docs/phase-1-secops.md#course-phase-4--write-detections).
 
 **Phase 5 — Controlled Honeypot Activation (Weaken & expose)** · Course checklist completed Dec 30, 2026
 
-Captured a pre-breach investigation package (student-reported), recorded the UTC exposure reference using Defender DeviceInfo and verified both scheduled Sentinel rules were enabled. Documented the audit timestamp limitation and learned to scope my detections in the shared SIEM. [View the Phase 5 evidence record](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-5--controlled-honeypot-activation-weaken--expose).
+Captured a pre-breach investigation package (student-reported), recorded the UTC exposure reference using Defender DeviceInfo and verified both scheduled Sentinel rules were enabled. Documented the audit timestamp limitation and learned to scope my detections in the shared SIEM. [View the Phase 5 evidence record](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone/blob/main/docs/phase-1-secops.md#course-phase-5--controlled-honeypot-activation-weaken--expose).
 
 **Next: Phase 6 — Detect the Breach (planned Dec 31; containment verification pending)** · STIG checks verified 0/10 · AI tests run 0.
 
 [View all course phases (0–10) and project evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#honeypot-course-roadmap-phases-010)
+
+</details>
 
 ---
 
