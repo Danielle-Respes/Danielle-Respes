@@ -83,7 +83,11 @@ Configured AMA and a custom-text-log DCR; verified the SQL test marker, 47 MySQL
 
 Configured two Sentinel scheduled analytics rules with entity mapping. Validated zero matching VM logons and two expected local MySQL connections; corrected a device-name filter. [View the Phase 4 baseline evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-4--write-detections).
 
-**Next: Phase 5 — Controlled honeypot activation (safety review required)** · STIG checks verified 0/10 · AI tests run 0.
+**Phase 5 — Controlled Honeypot Activation (Weaken & expose)** · Course checklist completed Dec 30, 2026
+
+Captured a pre-breach investigation package (student-reported), recorded the UTC exposure reference using Defender DeviceInfo and verified both scheduled Sentinel rules were enabled. Documented the audit timestamp limitation and learned to scope my detections in the shared SIEM. [View the Phase 5 evidence record](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#course-phase-5--controlled-honeypot-activation-weaken--expose).
+
+**Next: Phase 6 — Detect the Breach (planned Dec 31; containment verification pending)** · STIG checks verified 0/10 · AI tests run 0.
 
 [View all course phases (0–10) and project evidence](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone#honeypot-course-roadmap-phases-010)
 
