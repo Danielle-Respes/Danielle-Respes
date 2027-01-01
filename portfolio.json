@@ -3,11 +3,11 @@
     "CompTIA Security+ (SY0-701)"
   ],
   "lab": {
-    "title": "Keystone Financial",
-    "status": "In Development",
+    "title": "Keystone Financial | Cyber Defense, Digital Forensics & AI Security",
+    "status": "Incident report published",
     "started": "December 28, 2026",
-    "date": "Dec. 29, 2026",
-    "progress": "I set up a Windows 11 VM in Azure, onboarded it to Microsoft Defender for Endpoint and verified local query logging in MySQL 8.0.45. In my first SQL lab, I populated four tables with 5,134 synthetic records. Next is centralized logging in Log Analytics. STIG checks verified 0/10 · AI tests run 0.",
+    "date": "Jan. 1, 2027",
+    "progress": "I traced a ransom demand through 53 seconds of MySQL activity and used Windows logs to confirm a separate Remote Desktop sign-in. I published a nine-page incident report with AI-assisted analysis. Ten Windows 11 STIG checks and AI security testing are planned.",
     "repo": "Keystone-Financial-AI-Security-Capstone",
     "image": "assets/phase-0-honeypot-architecture.webp",
     "preview": "assets/phase-0-profile-preview.webp"
