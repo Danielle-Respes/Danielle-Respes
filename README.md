@@ -10,9 +10,9 @@ My interests are **digital forensics and AI security**. In the LOG(N) Pacific Cy
 
 > **Cyber Range progress · January 2, 2027**
 >
-> LOG(N) Pacific notified me of a $100 reward for [Broken Guardrail](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail), the December 2026 Cyber Range threat hunt.
+> My first live hunt, Hidden Directive, was guided. On December 23, 2026, I completed all 37 challenges across seven stages of [Broken Guardrail](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail). I used AI to troubleshoot KQL and checked the logs myself. The evidence showed that credentials were staged. Whether they left the network remained an open question.
 >
-> I started with a guided investigation in Hidden Directive. On December 23, I completed all seven stages of Broken Guardrail. I used AI to troubleshoot KQL and checked the results against the logs to distinguish confirmed activity from possible data theft.
+> **Hunt results** · I was one of 19 participants who earned a perfect platform score among 23 finishers. LOG(N) Pacific also notified me that I won $100 in the random draw, which had seven winners. Report quality was judged separately.
 
 [![Keystone Financial — Explore all three Cyber Range projects](assets/keystone-financial.svg)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
