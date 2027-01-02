@@ -22,11 +22,11 @@ My interests are **digital forensics and AI security**. In the LOG(N) Pacific Cy
 
 Three Cyber Range investigations I completed on time using Microsoft Sentinel, Defender XDR and KQL.
 
-| Investigation | What I found | Flags |
-| --- | --- | ---: |
-| [**Broken Guardrail — AI Chatbot Abuse & Lateral Movement**](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail) | I traced AI chatbot abuse to a domain controller and counted 29,710 allowed command-and-control flows before containment. | 37/37 |
-| [**IRONSPINE — AI Software Supply Chain Compromise**](https://github.com/Danielle-Respes/Threat-Hunt-IRONSPINE) | I traced a compromised LiteLLM update across two Linux hosts. The logs showed a database export request but left data theft unconfirmed. | 23/23 |
-| [**PHP2Shell — WordPress Web Shell & Linux Forensics**](https://github.com/Danielle-Respes/Threat-Hunt-PHP2Shell) | I compared Apache and Linux Sysmon logs to trace 62 shell launches and identify 26 earlier requests. | 18/18 |
+| Investigation | What I found |
+| --- | --- |
+| [**Broken Guardrail — AI Chatbot Abuse & Lateral Movement**](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail) | I traced AI chatbot abuse to a domain controller and counted 29,710 allowed command-and-control flows before containment. |
+| [**IRONSPINE — AI Software Supply Chain Compromise**](https://github.com/Danielle-Respes/Threat-Hunt-IRONSPINE) | I traced a compromised LiteLLM update across two Linux hosts. The logs showed a database export request but left data theft unconfirmed. |
+| [**PHP2Shell — WordPress Web Shell & Linux Forensics**](https://github.com/Danielle-Respes/Threat-Hunt-PHP2Shell) | I compared Apache and Linux Sysmon logs to trace 62 shell launches and identify 26 earlier requests. |
 
 <details>
 <summary><strong>Reports, graphics and practice dates</strong></summary>
