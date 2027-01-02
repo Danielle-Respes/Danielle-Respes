@@ -8,6 +8,12 @@ I support 2,120+ students and staff at a high school in Council Rock School Dist
 
 My interests are **digital forensics and AI security**. In the LOG(N) Pacific Cyber Range, I practice reconstructing incidents and checking what the logs can actually prove.
 
+> **Cyber Range progress · January 2, 2027**
+>
+> LOG(N) Pacific notified me of a $100 reward for [Broken Guardrail](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail), the December 2026 Cyber Range threat hunt.
+>
+> I started with a guided investigation in Hidden Directive. On December 23, I completed all seven stages of Broken Guardrail. I used AI to troubleshoot KQL and checked the results against the logs to distinguish confirmed activity from possible data theft.
+
 [![Keystone Financial — Explore all three Cyber Range projects](assets/keystone-financial.svg)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
 [**Keystone Financial**](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone) is a fictional company I use for hands-on security projects. The honeypot and the hardening lab run on separate Azure VMs.
