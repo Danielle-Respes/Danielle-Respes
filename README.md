@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Senior Endpoint Technician &nbsp; · &nbsp; CompTIA Security+ certified</strong></p>
 
-<p align="center"><a href="https://danielle-respes.github.io/"><strong>Illustrated portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone">Keystone Financial</a> &nbsp; · &nbsp; <a href="#threat-hunts">Threat hunts</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/danielle-respes-64113767/">LinkedIn</a></p>
+<p align="center"><a href="https://danielle-respes.github.io/"><strong>Illustrated portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone">Keystone Financial</a> &nbsp; · &nbsp; <a href="#threat-hunts">Threat hunts</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/danielle-respes">LinkedIn</a></p>
 
 I support 2,120+ students and staff at a high school in Council Rock School District. I also work with IT leadership on assigned security alerts, using Microsoft Defender, Adlumin and KQL to investigate suspicious sign-ins and reported phishing.
 
