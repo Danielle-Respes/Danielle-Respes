@@ -54,7 +54,7 @@ Three Cyber Range investigations I completed on time using Microsoft Sentinel, D
 </details>
 
 <details>
-<summary><strong>Upcoming Cyber Range hunts · January and February 2027</strong></summary>
+<summary><img src="assets/upcoming-hunts-2027.svg" width="94%" alt="Upcoming Cyber Range hunts · January and February 2027" /></summary>
 
 | Investigation | What I Plan to Practice | Status |
 | :--- | :--- | :--- |
