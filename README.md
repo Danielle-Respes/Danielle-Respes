@@ -4,15 +4,16 @@
 
 <p align="center"><a href="https://danielle-respes.github.io/"><strong>Illustrated portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone">Keystone Financial</a> &nbsp; · &nbsp; <a href="#threat-hunts">Threat hunts</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/danielle-respes">LinkedIn</a></p>
 
+<a href="assets/broken-guardrail-results.svg"><img align="right" width="206" src="assets/broken-guardrail-results.svg" alt="Broken Guardrail results listing Danielle R among seven random-draw winners"></a>
+
 I support 2,120+ students and staff at a high school in Council Rock School District. I also work with IT leadership on assigned security alerts, using Microsoft Defender, Adlumin and KQL to investigate suspicious sign-ins and reported phishing.
 
 My interests are **digital forensics and AI security**. In the LOG(N) Pacific Cyber Range, I practice reconstructing incidents and checking what the logs can actually prove.
 
-> **Cyber Range progress · January 2, 2027**
->
-> My first live hunt, Hidden Directive, was guided. On December 23, 2026, I completed all 37 challenges across seven stages of [Broken Guardrail](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail). I used AI to troubleshoot KQL and checked the logs myself. The evidence showed that credentials were staged. Whether they left the network remained an open question.
->
-> **Hunt results** · I was one of 19 participants who earned a perfect platform score among 23 finishers. LOG(N) Pacific also notified me that I won $100 in the random draw, which had seven winners. Report quality was judged separately.
+[**Broken Guardrail**](https://github.com/Danielle-Respes/Threat-Hunt-Broken-Guardrail) · **Random-draw winner**  
+37/37 flags · AI help desk investigation · December 2026
+
+<br clear="all">
 
 [![Keystone Financial — Explore all three Cyber Range projects](assets/keystone-financial.svg)](https://github.com/Danielle-Respes/Keystone-Financial-AI-Security-Capstone)
 
