@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="228" viewBox="0 0 1100 228" role="img" aria-label="Explore Keystone Financial, a fictional company with three security projects">
+<defs>
+<linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#292359"/><stop offset=".52" stop-color="#464195"/><stop offset=".84" stop-color="#aa84da"/><stop offset="1" stop-color="#ffa988"/></linearGradient>
+<pattern id="grid" width="13" height="16" patternUnits="userSpaceOnUse"><path d="M2 4H8" stroke="#fcd1a3" stroke-width="4"/></pattern>
+<clipPath id="box"><rect width="1100" height="228" rx="23"/></clipPath></defs>
+<g clip-path="url(#box)">
+<rect width="1100" height="228" fill="url(#sky)"/>
+<circle cx="912" cy="128" r="106" fill="#ffe7aa" opacity=".22"/><circle cx="912" cy="128" r="84" fill="#ffe1a7"/>
+<path d="M590 228V174H660V141H724V85H750V126H803V103H835V161H949V108H976V134H995V90H1050V116H1100V228Z" fill="#7762b2"/>
+<path d="M635 228V179l55.760000000000005 -16  26.240000000000002 16V228Z" fill="#262357"/><rect x="639" y="184" width="50.019999999999996" height="44" fill="url(#grid)" opacity="0.7"/><path d="M722 228V132l43.52 -16  20.48 16V228Z" fill="#262357"/><rect x="726" y="137" width="39.04" height="91" fill="url(#grid)" opacity="0.35"/><path d="M791 228V61l42.84 -16  20.16 16V228Z" fill="#262357"/><rect x="795" y="66" width="38.43" height="162" fill="url(#grid)" opacity="0.7"/><path d="M857 228V151l49.64 -16  23.36 16V228Z" fill="#262357"/><rect x="861" y="156" width="44.53" height="72" fill="url(#grid)" opacity="0.35"/><path d="M938 228V96l40.800000000000004 -16  19.2 16V228Z" fill="#262357"/><rect x="942" y="101" width="36.6" height="127" fill="url(#grid)" opacity="0.7"/><path d="M1004 228V143l56.440000000000005 -16  26.560000000000002 16V228Z" fill="#262357"/><rect x="1008" y="148" width="50.629999999999995" height="80" fill="url(#grid)" opacity="0.35"/><path d="M1083 228V74l22.44 -16  10.56 16V228Z" fill="#262357"/><rect x="1087" y="79" width="20.13" height="149" fill="url(#grid)" opacity="0.7"/>
+<path d="M582 228Q849 171 1110 210V230Z" fill="#211d50"/><path d="M599 191Q753 45 992 61" fill="none" stroke="#fff3dc" stroke-width="2" stroke-dasharray="5 7"/>
+<g fill="#ffefe0"><circle cx="706" cy="114" r="6"/><circle cx="992" cy="61" r="6"/><path d="M650 42q1 13 15 15-14 1-15 15-1-14-15-15 14-2 15-15"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif" fill="#fff">
+<text x="44" y="51" font-size="19" letter-spacing="3" font-weight="bold" fill="#ffcfac">FEATURED LAB   /   CYBER RANGE</text>
+<text x="40" y="121" font-size="59" font-weight="bold">Keystone Financial</text>
+<text x="44" y="183" font-size="26" fill="#fff1db" font-weight="bold">Explore all three projects</text><path d="M369 174h39m-12-12 12 12-12 12" stroke="#ffcfac" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></svg>
